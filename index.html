@@ -6,7 +6,7 @@
 <title>Juan José Vegara Díaz — Desarrollador Backend Junior</title>
 <meta name="claude:search" content="Portfolio personal de un desarrollador backend junior: perfil, stack tecnológico, proyectos destacados, trayectoria y contacto. Diseño oscuro con luz de farol ámbar y key art de un videojuego propio. Una web de currículum y portfolio para búsqueda de empleo.">
 <link rel="artifact-thumbnail" href="assets/cinder-keyart.jpg">
-<meta name="description" content="Portfolio de Juan José Vegara Díaz: desarrollador backend junior (Java, Spring Boot, PHP, Laravel, SQL) en Málaga. Proyectos: Questudia, Albruma (Godot) y producción audiovisual con IA.">
+<meta name="description" content="Portfolio de Juan José Vegara Díaz: desarrollador backend junior (Java, Spring Boot, PHP, Laravel, SQL) en Málaga. Proyectos: gestor de gastos para hostelería, Questudia, Albruma (Godot) y producción audiovisual con IA.">
 <meta name="theme-color" content="#07080c">
 <meta property="og:title" content="Juan José Vegara Díaz — Desarrollador Backend Junior">
 <meta property="og:description" content="Java · Spring Boot · Laravel · Python · SQL. Proyectos: Questudia, Questudia Quiz API y Albruma. Málaga, abierto a oportunidades.">
@@ -212,6 +212,12 @@ h2 em{font-style:normal}
 .ai-art img{aspect-ratio:4/3;object-fit:cover}
 .ai-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}.ai-list div{border:1px solid var(--line2);border-radius:16px;padding:18px;background:rgba(7,8,12,.4)}.ai-list b{display:block;font:700 1rem var(--display);margin-bottom:6px}.ai-list span{color:var(--muted);font-size:.92rem}.ai-note{color:var(--dim);font-size:.9rem;margin:18px 0 4px}@media (max-width:980px){.ai-list{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:520px){.ai-list{grid-template-columns:1fr}}
 
+/* IA transparency */
+.iabox{border:1px solid rgba(94,230,255,.25);border-left:4px solid var(--cyan);border-radius:16px;padding:20px 24px;margin:-24px 0 36px;background:rgba(94,230,255,.05);max-width:900px}
+.iabox b{font:700 1.05rem var(--display);color:var(--cyan)}
+.iabox p{color:var(--muted);margin-top:6px}
+.iabox strong{color:var(--text)}
+
 /* Others */
 .others-title{font:700 1.3rem var(--display);margin:46px 0 16px}
 .others{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
@@ -324,7 +330,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <span class="status"><span class="dot"></span>Disponible · Málaga · híbrido o reubicación</span>
       <h1>Construyo el <span class="glow">backend</span><br>que nadie ve<br>y todo usa.</h1>
       <div class="role" aria-live="polite">&gt; <span id="typed"></span><span class="caret">&nbsp;</span></div>
-      <p class="lead">Soy <strong>Juan José Vegara Díaz</strong>, desarrollador backend junior. Trabajo con <strong>Java, Spring Boot, PHP/Laravel y SQL</strong>. Curso 2º de DAW (me titulo en 2027) y he trabajado en Bimfloat en desarrollo de videojuegos con IA. Antes pasé nueve años en hostelería, dos de ellos como encargado de equipo.</p>
+      <p class="lead">Soy <strong>Juan José Vegara Díaz</strong>, desarrollador backend junior. Trabajo con <strong>Java, Spring Boot, PHP/Laravel, Python y SQL</strong>. Curso 2º de DAW (me titulo en 2027) y he trabajado en Bimfloat en desarrollo de videojuegos con IA. Antes pasé nueve años en hostelería, dos de ellos como encargado: conozco el día a día de un bar desde dentro y ahora hago software para él.</p>
       <div class="actions">
         <a class="btn primary" href="#proyectos">Ver proyectos
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
@@ -377,7 +383,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         <h3>Quién soy</h3>
         <p>Pasé <strong>nueve años en hostelería</strong>, los dos últimos como <strong>encargado</strong>: formaba al personal nuevo, organizaba turnos y resolvía problemas con el local lleno. Ahí aprendí a trabajar bajo presión, a comunicarme con claridad y a no soltar un problema hasta resolverlo.</p>
         <p>Después me pasé a la programación. Estudio el <strong>Grado Superior en Desarrollo de Aplicaciones Web</strong> y me centro en el <strong>backend</strong>: modelado de datos, lógica de negocio, APIs y bases de datos relacionales. También me interesa el frontend y la experiencia de usuario.</p>
-        <p>De enero a junio de 2026 estuve en <strong>Bimfloat</strong>: primero en prácticas y después echando una mano en proyectos de videojuegos con IA generativa. Por mi cuenta estoy creando <strong>Albruma</strong>, un simulador 3D en Godot.</p>
+        <p>De enero a junio de 2026 estuve en <strong>Bimfloat</strong>: primero en prácticas y después echando una mano en proyectos de videojuegos con IA generativa. Por mi cuenta he hecho un <strong>gestor de gastos para bares</strong> y estoy creando <strong>Albruma</strong>, un simulador 3D en Godot. En todo uso IA como asistente, y lo digo claramente.</p>
       </article>
       <div class="tile t-num rv"><div class="big" data-count="9">0</div><span>años trabajando en equipo, 2 de ellos como encargado</span></div>
       <div class="tile t-num rv"><div class="big cy" data-count="13">0</div><span>tecnologías con las que he trabajado</span></div>
@@ -436,18 +442,45 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <div class="head rv">
       <div class="eyebrow">Proyectos</div>
       <h2>Lo que he <em>construido</em>.</h2>
-      <p class="sub">Mis tres proyectos principales: una plataforma web en Laravel, un simulador 3D hecho en Godot y la producción audiovisual con IA que hice para los juegos de Bimfloat.</p>
+      <p class="sub">Una app para hostelería, una plataforma web en Laravel, un simulador 3D hecho en Godot y la producción audiovisual con IA que hice para los juegos de Bimfloat.</p>
     </div>
 
+    <div class="iabox rv">
+      <b>Cómo uso la IA</b>
+      <p>En <strong>todos</strong> mis proyectos trabajo con asistentes de IA, sobre todo Claude. Yo pongo la idea, los requisitos y las pruebas; la IA me ayuda a escribir y revisar el código. Después lo pruebo, lo corrijo y me aseguro de entenderlo para poder explicarlo y mantenerlo. Cada proyecto indica cómo se usó.</p>
+    </div>
+
+    <!-- Gestor de gastos -->
+    <article class="proj rv" id="gestor" style="scroll-margin-top:90px">
+      <div class="media stackimg">
+        <img src="assets/gestor-escritorio.png" alt="Gestor de gastos de Café Ámbar: totales de hoy, semana y mes y desglose de la semana por días" loading="lazy">
+        <img src="assets/gestor-movil.png" alt="Gestor de gastos en el móvil: formulario para apuntar un gasto" loading="lazy">
+        <span class="badge">Demo en vivo</span>
+      </div>
+      <div class="body">
+        <span class="kicker">Hostelería · App web para móvil · 2026 · hecha con IA</span>
+        <h3>Gestor de gastos para bares</h3>
+        <p>App para apuntar los gastos del negocio desde el móvil, en la barra y en segundos: importe, concepto, categoría y forma de pago. La fecha, el día y la hora se guardan solos. La hice para un bar de verdad; esta demo usa un nombre, un logo y unos datos inventados.</p>
+        <ul class="feats">
+          <li>Pensada para usarse con prisa: botones grandes, modo de letra grande y tema claro u oscuro</li>
+          <li>Totales de hoy, de la semana y del mes, con filtros por día, semana, mes, año o fechas</li>
+          <li>Desglose por días, semanas, categorías y día de la semana</li>
+          <li>Corregir y borrar con «deshacer», e informe en PDF listo para el gestor o la contabilidad</li>
+        </ul>
+        <div class="tags"><span class="tag">JavaScript</span><span class="tag">HTML · CSS</span><span class="tag">localStorage</span><span class="tag">jsPDF</span><span class="tag">Mobile first</span><span class="tag">Hecho con IA</span></div>
+        <div class="plinks"><a href="gestor-gastos/" target="_blank" rel="noopener">Probar la demo ↗</a><span class="muted">Siguiente paso: backend en Python (FastAPI) para compartir los datos entre varios dispositivos</span></div>
+      </div>
+    </article>
+
     <!-- Questudia -->
-    <article class="proj rv" id="questudia" style="scroll-margin-top:90px">
+    <article class="proj flip rv" id="questudia" style="scroll-margin-top:90px">
       <div class="media stackimg">
         <img src="assets/questudia-panel.jpg" alt="Wireframe del panel principal de Questudia con nivel, XP, misiones y módulos" loading="lazy">
         <img src="assets/questudia-quiz.jpg" alt="Wireframe del cuestionario de Questudia" loading="lazy">
         <span class="badge">Proyecto final · en desarrollo</span>
       </div>
       <div class="body">
-        <span class="kicker">Proyecto Intermodular · 2º DAW · 2026–27</span>
+        <span class="kicker">Proyecto Intermodular · 2º DAW · 2026–27 · con ayuda de IA</span>
         <h3>Questudia</h3>
         <p>Plataforma web de aprendizaje gamificado para estudiantes de DAW. Los alumnos estudian por módulos, completan misiones diarias, suben de nivel con XP y se enfrentan a una «batalla final» por asignatura.</p>
         <ul class="feats">
@@ -456,20 +489,20 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
           <li>Desarrollo en sprints de dos semanas (V1–V8) con una API REST al final</li>
           <li>Sistema de progreso: niveles, misiones, logros y cuestionarios</li>
         </ul>
-        <div class="tags"><span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">MariaDB</span><span class="tag">API REST</span><span class="tag">UML</span><span class="tag">Figma</span></div>
+        <div class="tags"><span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">MariaDB</span><span class="tag">API REST</span><span class="tag">UML</span><span class="tag">Figma</span><span class="tag">Con ayuda de IA</span></div>
         <div class="plinks"><span class="muted">Repositorio público cuando termine la fase de diseño</span></div>
       </div>
     </article>
 
     <!-- Albruma (Godot) -->
-    <article class="proj flip rv" id="albruma" style="scroll-margin-top:90px">
+    <article class="proj rv" id="albruma" style="scroll-margin-top:90px">
       <div class="media">
         <img class="zoom" src="assets/albruma/pueblo.jpg" alt="Albruma: vista de la isla con los Brotes, árboles y la hoguera" loading="lazy">
         <div class="shade"></div>
         <span class="badge">Godot 4 · 3D</span>
       </div>
       <div class="body">
-        <span class="kicker">Videojuego 3D · Godot 4 + GDScript</span>
+        <span class="kicker">Videojuego 3D · Godot 4 + GDScript · hecho con IA</span>
         <h3>Albruma</h3>
         <p>Simulador divino de vida artificial. Tres náufragos de arcilla, los Brotes, llegan a una isla rodeada de bruma. Eres un dios olvidado: no les das órdenes, les envías visiones, regalos y señales, y ellos deciden qué hacer hasta convertirse en una ciudad.</p>
         <ul class="feats">
@@ -531,7 +564,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <article class="mini rv">
         <div class="mini-ico">Java</div>
         <div>
-          <span class="kicker">Ejercicio de clase · POO</span>
+          <span class="kicker">Ejercicio de clase · POO · con ayuda de IA</span>
           <h3>Shinigami POO</h3>
           <p>Ejercicio de 1º de DAW: un modelo de clases en Java con clase abstracta, herencia, composición y polimorfismo.</p>
           <div class="plinks"><a href="https://github.com/Juanjo3-7/bleach-shinigami-poo" target="_blank" rel="noopener">Ver en GitHub ↗</a></div>
@@ -602,7 +635,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 </section>
 </main>
 
-<footer><div class="wrap"><span>© <span id="yr"></span> Juan José Vegara Díaz</span><span class="mono">HTML · CSS · JS, sin frameworks</span></div></footer>
+<footer><div class="wrap"><span>© <span id="yr"></span> Juan José Vegara Díaz</span><span class="mono">HTML · CSS · JS, sin frameworks · hecho con ayuda de IA</span></div></footer>
 <div class="toast" id="toast">Email copiado ✓</div>
 
 <script>
@@ -631,7 +664,7 @@ if (!reduce && matchMedia('(hover:hover)').matches) {
 }
 
 // typewriter
-const roles = ['Desarrollador Backend Junior', 'Java · Spring Boot', 'PHP · Laravel · SQL', 'Godot · GDScript', 'Estudiante de 2º DAW'];
+const roles = ['Desarrollador Backend Junior', 'Java · Spring Boot', 'PHP · Laravel · SQL', 'Python · FastAPI', 'Software para hostelería', 'Godot · GDScript', 'Estudiante de 2º DAW'];
 const typed = document.getElementById('typed');
 if (reduce) typed.textContent = roles[0];
 else (async () => {
