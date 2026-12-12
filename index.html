@@ -210,6 +210,8 @@ h2 em{font-style:normal}
 /* Others */
 .others-title{font:700 1.3rem var(--display);margin:46px 0 16px}
 .others{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.mini.wide{grid-column:1/-1}.mini .tags{margin:4px 0 10px}
+.mini-ico.py{background:linear-gradient(135deg,#0f2a2a,#13161f);color:#5eead4;font-size:1rem}
 .mini{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:start;border:1px solid var(--line);border-radius:20px;padding:18px;background:var(--card)}
 .mini>img,.mini-ico{width:120px;height:120px;border-radius:14px;object-fit:cover}
 .mini-ico{display:grid;place-items:center;background:linear-gradient(135deg,#2a1020,#13161f);color:var(--amber);font:700 1.2rem var(--mono);border:1px solid var(--line2)}
@@ -353,8 +355,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
 <div class="marquee" aria-hidden="true">
   <div class="track">
-    <span>Java</span><span>Spring Boot</span><span>Laravel</span><span>PHP</span><span>SQL · MariaDB</span><span>JavaScript</span><span>React</span><span>Docker</span><span>Git</span><span>C#</span><span>Python</span><span>HTML · CSS</span><span>Canvas 2D</span><span>Electron</span>
-    <span>Java</span><span>Spring Boot</span><span>Laravel</span><span>PHP</span><span>SQL · MariaDB</span><span>JavaScript</span><span>React</span><span>Docker</span><span>Git</span><span>C#</span><span>Python</span><span>HTML · CSS</span><span>Canvas 2D</span><span>Electron</span>
+    <span>Java</span><span>Spring Boot</span><span>Laravel</span><span>PHP</span><span>SQL · MariaDB</span><span>JavaScript</span><span>React</span><span>Docker</span><span>Git</span><span>C#</span><span>Python</span><span>HTML · CSS</span><span>FastAPI</span><span>Godot</span><span>Electron</span>
+    <span>Java</span><span>Spring Boot</span><span>Laravel</span><span>PHP</span><span>SQL · MariaDB</span><span>JavaScript</span><span>React</span><span>Docker</span><span>Git</span><span>C#</span><span>Python</span><span>HTML · CSS</span><span>FastAPI</span><span>Godot</span><span>Electron</span>
   </div>
 </div>
 
@@ -400,7 +402,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         <div class="skill">Spring Boot <small class="hot">principal</small></div>
         <div class="skill">PHP · Laravel <small>proyecto final</small></div>
         <div class="skill">C# <small>formación</small></div>
-        <div class="skill">Python <small>nuevo · 2026</small></div>
+        <div class="skill">Python · FastAPI <small>API REST</small></div>
       </div>
       <div class="layer rv">
         <div class="lbl">// datos e infra</div><h3>Datos &amp; DevOps</h3>
@@ -502,6 +504,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <!-- Otros -->
     <h4 class="others-title rv">Otros proyectos</h4>
     <div class="others">
+      <article class="mini wide rv">
+        <div class="mini-ico py">{ API }</div>
+        <div>
+          <span class="kicker">Backend · Python · FastAPI · creado con ayuda de IA</span>
+          <h3>Questudia Quiz API</h3>
+          <p>API REST con el motor de cuestionarios de Questudia: corrige en el servidor, suma XP, sube de nivel y desbloquea logros. Repetir un test que ya dominas no da XP: solo cuenta la mejora. Hecha en capas con SQLAlchemy y Pydantic, con 31 tests en pytest, CI en GitHub Actions y Docker.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">SQLAlchemy</span><span class="tag">pytest</span><span class="tag">Docker</span></div>
+          <div class="plinks"><a href="https://github.com/Juanjo3-7/questudia-quiz-api" target="_blank" rel="noopener">Ver en GitHub ↗</a></div>
+        </div>
+      </article>
       <article class="mini rv">
         <img src="assets/cinder-keyart.jpg" alt="Key art de Cinder Signal" loading="lazy">
         <div>
