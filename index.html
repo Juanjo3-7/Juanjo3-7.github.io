@@ -6,7 +6,7 @@
 <title>Juan José Vegara Díaz — Desarrollador Backend Junior</title>
 <meta name="claude:search" content="Portfolio personal de un desarrollador backend junior: perfil, stack tecnológico, proyectos destacados, trayectoria y contacto. Diseño oscuro con luz de farol ámbar y key art de un videojuego propio. Una web de currículum y portfolio para búsqueda de empleo.">
 <link rel="artifact-thumbnail" href="assets/cinder-keyart.jpg">
-<meta name="description" content="Portfolio de Juan José Vegara Díaz: desarrollador backend junior (Java, Spring Boot, PHP, Laravel, SQL) en Málaga. Proyectos: Questudia, Cinder Signal y más.">
+<meta name="description" content="Portfolio de Juan José Vegara Díaz: desarrollador backend junior (Java, Spring Boot, PHP, Laravel, SQL) en Málaga. Proyectos: Questudia, Albruma (Godot) y producción audiovisual con IA.">
 <meta name="theme-color" content="#07080c">
 <meta property="og:title" content="Juan José Vegara Díaz — Desarrollador Backend Junior">
 <meta property="og:description" content="Java · Spring Boot · Laravel · SQL. Málaga. Abierto a oportunidades.">
@@ -182,6 +182,43 @@ h2 em{font-style:normal}
 .ai div:nth-child(1){grid-column:span 2;background:linear-gradient(135deg,rgba(167,139,250,.25),rgba(255,122,26,.12))}
 .ai div:nth-child(4){grid-column:span 2;background:linear-gradient(135deg,rgba(94,230,255,.16),rgba(167,139,250,.1))}
 
+/* Albruma strip */
+.strip{order:3;grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:0 8px 8px}
+.strip img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+
+/* AI work */
+.aiwork{border:1px solid var(--line);border-radius:28px;background:radial-gradient(700px circle at 90% 0%,rgba(167,139,250,.16),transparent 60%),var(--card);padding:clamp(24px,4vw,44px);margin-bottom:28px}
+.ai-head{max-width:760px}
+.ai-head h3{font:800 2.3rem/1.05 var(--display);letter-spacing:-.04em;margin:12px 0 14px}
+.ai-head p{color:var(--muted)}
+.aiwork h4{font:700 1.05rem var(--display);margin:34px 0 14px}
+.aiwork video,.aiwork img{display:block;width:100%;border-radius:14px;border:1px solid var(--line2);background:#000}
+.ai-video{display:grid;grid-template-columns:1.6fr 1fr;gap:20px;margin-top:30px;align-items:start}
+.ai-video b{font:700 1.1rem var(--display)}
+.ai-video p{color:var(--muted);margin:8px 0 16px;font-size:.95rem}
+.ai-video small{display:block;color:var(--dim);margin-top:8px;font-size:.85rem}
+.ai-loops{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.ai-loops video{aspect-ratio:16/9;object-fit:cover}
+.ai-chars{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.ai-chars figure{margin:0;background:#fff;border-radius:14px;overflow:hidden}
+.ai-chars img{border:0;border-radius:0;aspect-ratio:3/4;object-fit:contain;background:#fff}
+.ai-chars figcaption{text-align:center;color:#1b1e26;font-weight:600;font-size:.85rem;padding:6px 0 10px}
+.ai-art{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.ai-art img{aspect-ratio:4/3;object-fit:cover}
+.ai-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}.ai-list div{border:1px solid var(--line2);border-radius:16px;padding:18px;background:rgba(7,8,12,.4)}.ai-list b{display:block;font:700 1rem var(--display);margin-bottom:6px}.ai-list span{color:var(--muted);font-size:.92rem}.ai-note{color:var(--dim);font-size:.9rem;margin:18px 0 4px}@media (max-width:980px){.ai-list{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:520px){.ai-list{grid-template-columns:1fr}}
+
+/* Others */
+.others-title{font:700 1.3rem var(--display);margin:46px 0 16px}
+.others{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.mini{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:start;border:1px solid var(--line);border-radius:20px;padding:18px;background:var(--card)}
+.mini>img,.mini-ico{width:120px;height:120px;border-radius:14px;object-fit:cover}
+.mini-ico{display:grid;place-items:center;background:linear-gradient(135deg,#2a1020,#13161f);color:var(--amber);font:700 1.2rem var(--mono);border:1px solid var(--line2)}
+.mini h3{font:700 1.2rem var(--display);margin:6px 0 8px}
+.mini p{color:var(--muted);font-size:.93rem}
+.mini .plinks{margin-top:12px}
+@media (max-width:980px){.ai-video,.others{grid-template-columns:1fr}.ai-loops,.ai-art,.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.ai-chars{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:520px){.mini{grid-template-columns:1fr}.mini>img,.mini-ico{width:100%;height:160px}}
+
 /* timeline */
 .tl{position:relative;padding-left:34px}
 .tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--amber),var(--violet),transparent)}
@@ -311,7 +348,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       </div>
     </aside>
   </div>
-  <span class="credit">Imagen: key art de Cinder Signal, mi juego</span>
+  <span class="credit">Imagen: key art de Cinder Signal, generada con IA</span>
 </section>
 
 <div class="marquee" aria-hidden="true">
@@ -333,7 +370,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         <h3>Quién soy</h3>
         <p>Pasé <strong>nueve años en hostelería</strong>, los dos últimos como <strong>encargado</strong>: formaba al personal nuevo, organizaba turnos y resolvía problemas con el local lleno. Ahí aprendí a trabajar bajo presión, a comunicarme con claridad y a no soltar un problema hasta resolverlo.</p>
         <p>Después me pasé a la programación. Estudio el <strong>Grado Superior en Desarrollo de Aplicaciones Web</strong> y me centro en el <strong>backend</strong>: modelado de datos, lógica de negocio, APIs y bases de datos relacionales. También me interesa el frontend y la experiencia de usuario.</p>
-        <p>De enero a junio de 2026 estuve en <strong>Bimfloat</strong>: primero en prácticas y después echando una mano en proyectos de videojuegos con IA generativa. En mi tiempo libre he creado un <strong>juego completo en JavaScript</strong>.</p>
+        <p>De enero a junio de 2026 estuve en <strong>Bimfloat</strong>: primero en prácticas y después echando una mano en proyectos de videojuegos con IA generativa. Por mi cuenta estoy creando <strong>Albruma</strong>, un simulador 3D en Godot.</p>
       </article>
       <div class="tile t-num rv"><div class="big" data-count="9">0</div><span>años trabajando en equipo, 2 de ellos como encargado</span></div>
       <div class="tile t-num rv"><div class="big cy" data-count="13">0</div><span>tecnologías con las que he trabajado</span></div>
@@ -375,11 +412,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       </div>
       <div class="layer rv">
         <div class="lbl">// interfaz</div><h3>Frontend</h3>
-        <div class="skill">JavaScript <small class="hot">juego propio</small></div>
+        <div class="skill">JavaScript <small class="hot">web</small></div>
         <div class="skill">HTML5 · CSS3 <small>maquetación</small></div>
         <div class="skill">React <small>componentes</small></div>
-        <div class="skill">Canvas 2D <small>render en tiempo real</small></div>
+        <div class="skill">Godot 4 · GDScript <small class="hot">juego 3D</small></div>
         <div class="skill">Figma <small>wireframes</small></div>
+        <div class="skill">IA generativa <small>imagen · vídeo · música</small></div>
       </div>
     </div>
   </div>
@@ -391,7 +429,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <div class="head rv">
       <div class="eyebrow">Proyectos</div>
       <h2>Lo que he <em>construido</em>.</h2>
-      <p class="sub">Un proyecto final de grado, un juego hecho desde cero, un ejercicio de diseño orientado a objetos y mi trabajo en Bimfloat.</p>
+      <p class="sub">Mis tres proyectos principales: una plataforma web en Laravel, un simulador 3D hecho en Godot y la producción audiovisual con IA que hice para los juegos de Bimfloat.</p>
     </div>
 
     <!-- Questudia -->
@@ -416,103 +454,73 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       </div>
     </article>
 
-    <!-- Cinder Signal -->
+    <!-- Albruma (Godot) -->
     <article class="proj flip rv">
       <div class="media">
-        <img class="zoom" src="assets/cinder-keyart.jpg" alt="Key art de Cinder Signal: figura con farol en una ciudad gótica inundada" loading="lazy">
+        <img class="zoom" src="assets/albruma/pueblo.jpg" alt="Albruma: vista de la isla con los Brotes, árboles y la hoguera" loading="lazy">
         <div class="shade"></div>
-        <span class="badge">Proyecto personal · v0.7.0</span>
+        <span class="badge">Godot 4 · 3D</span>
       </div>
       <div class="body">
-        <span class="kicker">Juego indie para PC · JavaScript puro</span>
-        <h3>Cinder Signal: Night Dispatch</h3>
-        <p>Juego de supervivencia táctica en 2D, vista cenital. El farol es a la vez tu arma, tu fuente de información y tu recurso más escaso. Lo he hecho entero desde cero, sin motor de juego.</p>
+        <span class="kicker">Videojuego 3D · Godot 4 + GDScript</span>
+        <h3>Albruma</h3>
+        <p>Simulador divino de vida artificial. Tres náufragos de arcilla, los Brotes, llegan a una isla rodeada de bruma. Eres un dios olvidado: no les das órdenes, les envías visiones, regalos y señales, y ellos deciden qué hacer hasta convertirse en una ciudad.</p>
         <ul class="feats">
-          <li>Motor propio sobre Canvas 2D: bucle de juego, colisiones, IA de enemigos y combate con un cono de luz</li>
-          <li>8 sectores con jefe final, progresión con XP y mejoras permanentes</li>
-          <li>Partidas guardadas en local, interfaz en español e inglés</li>
-          <li>Versión de escritorio con Electron e instalador para Windows</li>
-          <li>Versiones documentadas con changelog, de la 0.2 a la 0.7</li>
+          <li>Isla procedural con terreno moldeable, agua, vegetación al viento y ciclo de día y noche, todo generado por código con shaders propios</li>
+          <li>Habitantes con nombre, carácter, sueños, amistades, parejas, hijos y muerte, que toman decisiones por utilidad</li>
+          <li>Modo en primera persona: bajas de incógnito, hablas con ellos y te recuerdan</li>
+          <li>6 capítulos con misiones, guardado y carga, y pruebas automáticas que simulan días de juego</li>
+          <li>Música y efectos de sonido sintetizados con un script de Python</li>
         </ul>
-        <div class="tags"><span class="tag">JavaScript</span><span class="tag">Canvas 2D</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Electron</span><span class="tag">Node.js</span></div>
-        <div class="plinks">
-          <a href="https://github.com/Juanjo3-7/cinder-signal-night-dispatch" target="_blank" rel="noopener">Ver código en GitHub ↗</a>
-          <a href="assets/cinder-mapas.jpg" target="_blank">Diseño de los 8 mapas ↗</a>
-        </div>
+        <div class="tags"><span class="tag">Godot 4</span><span class="tag">GDScript</span><span class="tag">Shaders</span><span class="tag">Python</span><span class="tag">Desarrollo con IA</span></div>
+      </div>
+      <div class="strip">
+        <img src="assets/albruma/noche.jpg" alt="Albruma de noche, con la hoguera encendida" loading="lazy">
+        <img src="assets/albruma/nacimiento.jpg" alt="Albruma: aviso de un nacimiento en la aldea" loading="lazy">
+        <img src="assets/albruma/encarnado.jpg" alt="Albruma en primera persona, caminando entre los Brotes" loading="lazy">
+        <img src="assets/albruma/bruma.jpg" alt="Albruma: la isla vista desde arriba, rodeada de bruma" loading="lazy">
       </div>
     </article>
 
-    <!-- Bleach POO -->
-    <article class="proj rv">
-      <div class="media">
-        <div class="uml">
-          <svg viewBox="0 0 520 330" role="img" aria-label="Diagrama de clases: Shinigami abstracta con subclases Capitán, Teniente, Puro, Mestizo y Sustituto, compuesta con Zanpakuto">
-            <defs><marker id="tri" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#07080c" stroke="#ffb347"/></marker>
-            <marker id="dia" viewBox="0 0 12 12" refX="1" refY="6" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,6 L6,1 L11,6 L6,11 z" fill="#5ee6ff"/></marker></defs>
-            <g stroke="#ffb347" stroke-width="1.4" fill="none">
-              <path d="M52 250 V205 H468 V250"/><path d="M156 250 V205"/><path d="M260 250 V205"/><path d="M364 250 V205"/>
-              <path d="M260 205 V150" marker-end="url(#tri)"/>
-            </g>
-            <path d="M332 104 H392" stroke="#5ee6ff" stroke-width="1.4" marker-start="url(#dia)"/>
-            <rect x="170" y="60" width="180" height="88" rx="10" fill="#13161f" stroke="#ffb347"/>
-            <text x="260" y="82" text-anchor="middle" fill="#9aa1b2" font-size="11">«abstract»</text>
-            <text x="260" y="102" text-anchor="middle" fill="#eef0f5" font-size="16" font-weight="600">Shinigami</text>
-            <line x1="170" y1="112" x2="350" y2="112" stroke="#2a2f3c"/>
-            <text x="184" y="132" fill="#a78bfa" font-size="11">+ atacar(): int</text>
-            <rect x="392" y="80" width="112" height="48" rx="10" fill="#0f1d24" stroke="#5ee6ff"/>
-            <text x="448" y="109" text-anchor="middle" fill="#a9eefc" font-size="14">Zanpakuto</text>
-            <g font-size="12" fill="#eef0f5" text-anchor="middle">
-              <rect x="8" y="250" width="88" height="40" rx="8" fill="#13161f" stroke="#3a3f4d"/><text x="52" y="275">Capitán</text>
-              <rect x="112" y="250" width="88" height="40" rx="8" fill="#13161f" stroke="#3a3f4d"/><text x="156" y="275">Teniente</text>
-              <rect x="216" y="250" width="88" height="40" rx="8" fill="#13161f" stroke="#3a3f4d"/><text x="260" y="275">Puro</text>
-              <rect x="320" y="250" width="88" height="40" rx="8" fill="#13161f" stroke="#3a3f4d"/><text x="364" y="275">Mestizo</text>
-              <rect x="424" y="250" width="88" height="40" rx="8" fill="#13161f" stroke="#3a3f4d"/><text x="468" y="275">Sustituto</text>
-            </g>
-            <text x="260" y="320" text-anchor="middle" fill="#6b7285" font-size="10">herencia · composición · polimorfismo en el cálculo de daño</text>
-          </svg>
-        </div>
-        <span class="badge">Java · POO</span>
+    <!-- Producción con IA -->
+    <article class="aiwork rv">
+      <div class="ai-head">
+        <span class="kicker">Bimfloat · ene–jun 2026 · juegos infantiles para Nintendo Switch y Android</span>
+        <h3>Producción audiovisual con IA</h3>
+        <p>En Bimfloat produje con IA generativa el arte, la animación y los vídeos musicales de varios juegos infantiles: personajes, portadas, escenarios animados y videoclips subtitulados. También investigué qué herramientas encajaban mejor en el flujo de trabajo del equipo.</p>
       </div>
-      <div class="body">
-        <span class="kicker">Práctica de diseño orientado a objetos</span>
-        <h3>Shinigami POO</h3>
-        <p>Un modelo de clases en Java que usa un universo de anime como excusa para practicar los cuatro pilares de la POO de forma clara y bien documentada.</p>
-        <ul class="feats">
-          <li>Clase abstracta <code class="mono">Shinigami</code> con herencia por categoría y por tipo</li>
-          <li>Composición con <code class="mono">Zanpakuto</code>: cada personaje tiene su arma</li>
-          <li>Polimorfismo en el combate: cada subclase calcula el daño a su manera</li>
-          <li>Encapsulación y documentación del diseño en Markdown</li>
-        </ul>
-        <div class="tags"><span class="tag">Java</span><span class="tag">POO</span><span class="tag">UML</span><span class="tag">Git</span></div>
-        <div class="plinks"><a href="https://github.com/Juanjo3-7/bleach-shinigami-poo" target="_blank" rel="noopener">Ver código en GitHub ↗</a></div>
+
+      <div class="ai-list">
+        <div><b>Personajes</b><span>Diseño de los personajes protagonistas de cada juego, con coherencia de estilo entre escenas.</span></div>
+        <div><b>Escenarios animados</b><span>Fondos generados con IA y animados en bucle para cada mundo del juego.</span></div>
+        <div><b>Videoclips musicales</b><span>Canciones y letras originales, montaje y subtítulos para público infantil.</span></div>
+        <div><b>Portadas y logotipos</b><span>Arte de portada y logotipos para Nintendo Switch y Android.</span></div>
       </div>
+      <p class="ai-note">Muestras disponibles bajo petición.</p>      <div class="tags"><span class="tag">IA generativa de imagen</span><span class="tag">Vídeo con IA</span><span class="tag">Música con IA</span><span class="tag">Edición y subtitulado</span><span class="tag">Trabajo en equipo</span></div>
     </article>
 
-    <!-- Bimfloat -->
-    <article class="proj flip rv">
-      <div class="media">
-        <div class="ai">
-          <div><span></span>Arte y recursos gráficos con IA</div>
-          <div><span></span>Vídeo y animación</div>
-          <div><span></span>Música y letras</div>
-          <div><span></span>Comparativa de herramientas de IA</div>
-          <div><span></span>Switch · Android</div>
+    <!-- Otros -->
+    <h4 class="others-title rv">Otros proyectos</h4>
+    <div class="others">
+      <article class="mini rv">
+        <img src="assets/cinder-keyart.jpg" alt="Key art de Cinder Signal" loading="lazy">
+        <div>
+          <span class="kicker">Juego 2D · JavaScript · creado con IA</span>
+          <h3>Cinder Signal: Night Dispatch</h3>
+          <p>Prototipo de supervivencia táctica en el que el farol es tu arma y tu recurso. Lo hice con IA: yo planteé la idea, las mecánicas y las pruebas versión a versión, y la IA generó el código y el arte. Llegó a 8 niveles, versión de escritorio con Electron y changelog de la v0.2 a la v0.7.</p>
+          <div class="plinks"><a href="https://github.com/Juanjo3-7/cinder-signal-night-dispatch" target="_blank" rel="noopener">Ver en GitHub ↗</a></div>
         </div>
-        <span class="badge">Bimfloat · ene–jun 2026</span>
-      </div>
-      <div class="body">
-        <span class="kicker">Game Development Intern · AI &amp; Multimedia</span>
-        <h3>Juegos infantiles con IA generativa</h3>
-        <p>En Bimfloat formé parte del equipo que produce juegos musicales infantiles para Nintendo Switch y Android, primero en prácticas y después colaborando en proyectos con IA. Me encargaba de crear los recursos y de buscar y probar las herramientas de IA que mejor encajan en el flujo de producción.</p>
-        <ul class="feats">
-          <li>Fondos, personajes y portadas creados con IA generativa</li>
-          <li>Animación de imágenes estáticas y edición de vídeo subtitulado</li>
-          <li>Composición de canciones y letras originales para los juegos</li>
-          <li>Preparación de los recursos para integrarlos en el proyecto multiplataforma</li>
-        </ul>
-        <div class="tags"><span class="tag">IA generativa</span><span class="tag">Producción multimedia</span><span class="tag">Trabajo en equipo</span></div>
-      </div>
-    </article>
+      </article>
+      <article class="mini rv">
+        <div class="mini-ico">Java</div>
+        <div>
+          <span class="kicker">Ejercicio de clase · POO</span>
+          <h3>Shinigami POO</h3>
+          <p>Ejercicio de 1º de DAW: un modelo de clases en Java con clase abstracta, herencia, composición y polimorfismo.</p>
+          <div class="plinks"><a href="https://github.com/Juanjo3-7/bleach-shinigami-poo" target="_blank" rel="noopener">Ver en GitHub ↗</a></div>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -606,7 +614,7 @@ if (!reduce && matchMedia('(hover:hover)').matches) {
 }
 
 // typewriter
-const roles = ['Desarrollador Backend Junior', 'Java · Spring Boot', 'PHP · Laravel · SQL', 'Creador de Cinder Signal', 'Estudiante de 2º DAW'];
+const roles = ['Desarrollador Backend Junior', 'Java · Spring Boot', 'PHP · Laravel · SQL', 'Godot · GDScript', 'Estudiante de 2º DAW'];
 const typed = document.getElementById('typed');
 if (reduce) typed.textContent = roles[0];
 else (async () => {
