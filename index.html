@@ -60,7 +60,7 @@ nav{height:72px;display:flex;align-items:center;justify-content:space-between}
 /* hero */
 :root{color-scheme:dark}
 .hero{position:relative;min-height:100vh;display:grid;align-items:center;padding:120px 0 80px;z-index:1;
-  background:linear-gradient(90deg,var(--bg) 18%,rgba(7,8,12,.82) 45%,rgba(7,8,12,.25) 75%,rgba(7,8,12,.55)),linear-gradient(0deg,var(--bg),transparent 30%),url(assets/cinder-keyart.jpg) 70% center/cover no-repeat}
+  background:radial-gradient(900px circle at 78% 38%,rgba(255,150,40,.16),transparent 60%),radial-gradient(700px circle at 8% 90%,rgba(94,230,255,.08),transparent 60%),linear-gradient(0deg,var(--bg),transparent 35%),linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px) 0 0/44px 44px,var(--bg)}
 .hero .credit{position:absolute;right:24px;bottom:22px;font-size:.78rem;color:rgba(255,255,255,.55)}
 .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:60px;align-items:center}
 .status{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border:1px solid var(--line2);border-radius:99px;font-size:.84rem;color:var(--muted);background:rgba(255,255,255,.03)}
@@ -327,7 +327,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 <section class="hero" id="inicio">
   <div class="wrap hero-grid">
     <div>
-      <span class="status"><span class="dot"></span>Disponible · Málaga · híbrido o reubicación</span>
+      <span class="status"><span class="dot"></span>Disponible · Málaga · presencial, híbrido o reubicación</span>
       <h1>Construyo el <span class="glow">backend</span><br>que nadie ve<br>y todo usa.</h1>
       <div class="role" aria-live="polite">&gt; <span id="typed"></span><span class="caret">&nbsp;</span></div>
       <p class="lead">Soy <strong>Juan José Vegara Díaz</strong>, desarrollador backend junior. Trabajo con <strong>Java, Spring Boot, PHP/Laravel, Python y SQL</strong>. Curso 2º de DAW (me titulo en 2027) y he trabajado en Bimfloat en desarrollo de videojuegos con IA. Antes pasé nueve años en hostelería, dos de ellos como encargado: conozco el día a día de un bar desde dentro y ahora hago software para él.</p>
@@ -353,15 +353,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 <div><span class="k">public record</span> <span class="p">Developer</span>(</div>
 <div>&nbsp;&nbsp;nombre <span class="s">"Juanjo Vegara"</span>,</div>
 <div>&nbsp;&nbsp;base &nbsp;&nbsp;<span class="s">"Málaga, ES"</span>,</div>
-<div>&nbsp;&nbsp;stack &nbsp;<span class="s">["Java","Spring","Laravel","SQL"]</span>,</div>
-<div>&nbsp;&nbsp;equipo <span class="n">9</span> <span class="c">// años liderando y colaborando</span></div>
+<div>&nbsp;&nbsp;stack &nbsp;<span class="s">["Java","Python","Laravel","SQL"]</span>,</div>
+<div>&nbsp;&nbsp;equipo <span class="n">9</span> <span class="c">// años · 2 de encargado</span></div>
 <div>) {</div>
 <div>&nbsp;&nbsp;<span class="k">boolean</span> <span class="p">disponible</span>() { <span class="k">return</span> <span class="n">true</span>; }</div>
 <div>}</div>
       </div>
     </aside>
   </div>
-  <span class="credit">Imagen: key art de Cinder Signal, generada con IA</span>
 </section>
 
 <div class="marquee" aria-hidden="true">
@@ -376,7 +375,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   <div class="wrap">
     <div class="head rv">
       <div class="eyebrow">Perfil</div>
-      <h2>Vengo de dirigir un equipo en hostelería. <em>Ahora escribo el código.</em></h2>
+      <h2>Vengo de dirigir un equipo en hostelería. <em>Ahora hago software para ella.</em></h2>
     </div>
     <div class="bento">
       <article class="tile t-story rv">
@@ -386,7 +385,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         <p>De enero a junio de 2026 estuve en <strong>Bimfloat</strong>: primero en prácticas y después echando una mano en proyectos de videojuegos con IA generativa. Por mi cuenta he hecho un <strong>gestor de gastos para bares</strong> y estoy creando <strong>Albruma</strong>, un simulador 3D en Godot. En ellos uso IA como asistente, y lo digo claramente.</p>
       </article>
       <div class="tile t-num rv"><div class="big" data-count="9">0</div><span>años trabajando en equipo, 2 de ellos como encargado</span></div>
-      <div class="tile t-num rv"><div class="big cy" data-count="13">0</div><span>tecnologías con las que he trabajado</span></div>
+      <div class="tile t-num rv"><div class="big cy" data-count="1">0</div><span>app creada para un bar real: el gestor de gastos</span></div>
       <div class="tile t-wide rv">
         <h3>Soft skills</h3>
         <div class="pills"><span class="pill">Comunicación técnica</span><span class="pill">Empatía y asertividad</span><span class="pill">Gestión del tiempo</span><span class="pill">Pensamiento lógico</span><span class="pill">Aprendizaje autónomo</span><span class="pill">Liderazgo de equipo</span></div>
@@ -585,7 +584,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <div class="tl">
         <div class="ev rv">
           <div class="when">ENE 2026 — JUN 2026</div>
-          <h3>Game Development Intern · AI &amp; Multimedia</h3>
+          <h3>Prácticas en desarrollo de videojuegos · IA y multimedia</h3>
           <div class="where">Bimfloat · Málaga · Prácticas y colaboración posterior en proyectos con IA</div>
           <p>Recursos gráficos, vídeo, animación y música con IA generativa para juegos de Nintendo Switch y Android. Investigación y evaluación de herramientas de IA dentro del equipo.</p>
         </div>
@@ -664,7 +663,7 @@ if (!reduce && matchMedia('(hover:hover)').matches) {
 }
 
 // typewriter
-const roles = ['Desarrollador Backend Junior', 'Java · Spring Boot', 'PHP · Laravel · SQL', 'Python · FastAPI', 'Software para hostelería', 'Godot · GDScript', 'Estudiante de 2º DAW'];
+const roles = ['Software para hostelería', 'Python · FastAPI', 'Desarrollador Backend Junior', 'Java · Spring Boot', 'PHP · Laravel · SQL', 'Godot · GDScript', 'Estudiante de 2º DAW'];
 const typed = document.getElementById('typed');
 if (reduce) typed.textContent = roles[0];
 else (async () => {
